@@ -3,241 +3,197 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kompyuter savodxonligi — bilim testi</title>
+<title>Al-Xorazmiy vorislari — 1-chorak takrorlash testi</title>
 <style>
 :root{--bg:#f3f5fa;--card:#fff;--tx:#1d2433;--mut:#667085;--pri:#3b5bdb;--ok:#2b9348;--bad:#d62839;--line:#e3e7f0}
-@media (prefers-color-scheme:dark){:root{--bg:#12151d;--card:#1c212d;--tx:#eef1f8;--mut:#9aa4b8;--pri:#7b93ff;--ok:#4cc26a;--bad:#ff6b78;--line:#2c3446}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--tx);font-family:"Segoe UI",Arial,sans-serif;line-height:1.5}
-.wrap{max-width:760px;margin:0 auto;padding:20px 14px 50px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;box-shadow:0 2px 10px rgba(0,0,0,.05)}
-h1{margin:0 0 6px;font-size:26px}h2{margin:0 0 14px;font-size:21px;line-height:1.4}
-p{margin:6px 0;color:var(--mut)}
-input[type=text]{width:100%;padding:13px 14px;font-size:18px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--tx);outline:none}
-input[type=text]:focus{border-color:var(--pri)}
-button{font:inherit;cursor:pointer;border:0;border-radius:10px;padding:12px 22px;background:var(--pri);color:#fff;font-weight:600}
-button.sec{background:transparent;color:var(--pri);border:2px solid var(--pri)}
-button:disabled{opacity:.4;cursor:default}
+@media(prefers-color-scheme:dark){:root{--bg:#12151d;--card:#1c212d;--tx:#eef1f8;--mut:#9aa4b8;--pri:#7b93ff;--ok:#4cc26a;--bad:#ff6b78;--line:#2c3446}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font-family:"Segoe UI",Arial,sans-serif;line-height:1.5}
+.wrap{max-width:800px;margin:0 auto;padding:20px 14px 50px}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+h1{margin:0 0 6px;font-size:26px}h2{margin:0 0 14px;font-size:21px;line-height:1.4}p{margin:6px 0;color:var(--mut)}
+input[type=text]{width:100%;padding:13px 14px;font-size:17px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:var(--tx);outline:none}
+input[type=text]:focus{border-color:var(--pri)}button{font:inherit;cursor:pointer;border:0;border-radius:10px;padding:12px 20px;background:var(--pri);color:#fff;font-weight:600}
+button.sec{background:transparent;color:var(--pri);border:2px solid var(--pri)}button:disabled{opacity:.4;cursor:default}
 .top{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--mut);margin-bottom:8px;gap:8px;flex-wrap:wrap}
-.bar{height:8px;background:var(--line);border-radius:8px;overflow:hidden;margin-bottom:16px}
-.bar i{display:block;height:100%;background:var(--pri);transition:width .25s}
+.bar{height:8px;background:var(--line);border-radius:8px;overflow:hidden;margin-bottom:16px}.bar i{display:block;height:100%;background:var(--pri);transition:width .25s}
 .tag{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:20px;background:var(--bg);color:var(--pri);border:1px solid var(--line);margin-bottom:10px}
 .opt{display:block;width:100%;text-align:left;margin:8px 0;padding:13px 16px;background:var(--bg);color:var(--tx);border:2px solid var(--line);font-weight:500}
 .opt.sel{border-color:var(--pri);background:color-mix(in srgb,var(--pri) 14%,var(--bg))}
-.nav{display:flex;justify-content:space-between;gap:10px;margin-top:22px}
-.dots{display:flex;flex-wrap:wrap;gap:5px;margin-top:18px}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:22px}.dots{display:flex;flex-wrap:wrap;gap:5px;margin-top:18px}
 .dots b{width:28px;height:28px;border-radius:7px;display:grid;place-items:center;font-size:12px;cursor:pointer;background:var(--bg);border:1px solid var(--line);color:var(--mut)}
-.dots b.done{background:color-mix(in srgb,var(--pri) 22%,var(--bg));color:var(--tx)}
-.dots b.cur{outline:2px solid var(--pri)}
-.score{text-align:center;padding:10px 0 18px}
-.big{font-size:64px;font-weight:800;color:var(--pri);line-height:1}
-.stats{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px 0}
-.stats div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 18px}
-.rv{border-top:1px solid var(--line);padding:12px 0;font-size:15px}
-.rv .y{color:var(--ok);font-weight:700}.rv .n{color:var(--bad);font-weight:700}
-.hide{display:none}
-@media print{.noprint{display:none}body{background:#fff;color:#000}}
+.dots b.done{background:color-mix(in srgb,var(--pri) 22%,var(--bg));color:var(--tx)}.dots b.cur{outline:2px solid var(--pri)}
+.score{text-align:center;padding:10px 0 18px}.big{font-size:64px;font-weight:800;color:var(--pri);line-height:1}
+.stats{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px 0}.stats div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 18px}
+.rv{border-top:1px solid var(--line);padding:12px 0;font-size:15px}.rv .y{color:var(--ok);font-weight:700}.rv .n{color:var(--bad);font-weight:700}
+.hide{display:none}.hint{font-size:13px}.footer{text-align:center;color:var(--mut);font-size:12px;margin-top:18px}
+@media(max-width:520px){.card{padding:18px}h1{font-size:22px}.big{font-size:52px}.nav button{padding:11px 13px}}
+@media print{.noprint{display:none!important}body{background:#fff;color:#000}}
 </style>
 </head>
 <body>
 <div class="wrap">
-
 <div id="start" class="card">
-  <h1>💻 Kompyuter savodxonligi testi</h1>
-  <p>70 ta savol (14 ta mavzudan 5 tadan): <b>50 ta ochiq</b> (variantdan tanlaysiz) va <b>20 ta yopiq</b> (javobni oʻzingiz yozasiz).</p>
-  <p>Yozma savollarda javobni qisqa yozing (1–3 soʻz, qisqartma). Katta-kichik harf farq qilmaydi. Savollar orasida oldinga-orqaga oʻtish mumkin.</p>
-  <p style="margin-top:18px"><b>Ism va familiyangiz:</b></p>
-  <input type="text" id="name" placeholder="Masalan: Aliyev Vali" autocomplete="off">
-  <div class="nav" style="justify-content:flex-start"><button id="go">Testni boshlash →</button></div>
+<h1>💻 Al-Xorazmiy vorislari</h1>
+<h2>1-chorak — katta takrorlash testi</h2>
+<p>9 haftada oʻtilgan mavzular boʻyicha 100 ta savol: <b>70 ta variantli</b> va <b>30 ta yozma</b>.</p>
+<p>Variantli savollarda bitta toʻgʻri javobni tanlang. Yozma savollarga qisqa va aniq javob yozing. Savollar orasida oldinga-orqaga oʻtish mumkin.</p>
+<p class="hint">Eslatma: yozma javoblar avtomatik tekshiriladi. Javobni asosiy atama yoki qisqa ibora bilan yozing.</p>
+<p style="margin-top:18px"><b>Ism va familiyangiz:</b></p>
+<input type="text" id="name" placeholder="Masalan: Aliyev Vali" autocomplete="off">
+<div class="nav" style="justify-content:flex-start"><button id="go">Testni boshlash →</button></div>
 </div>
-
 <div id="quiz" class="card hide">
-  <div class="top"><span id="who"></span><span id="cnt"></span><span id="time">⏱ 00:00</span></div>
-  <div class="bar"><i id="pb"></i></div>
-  <div id="qbox"></div>
-  <div class="nav">
-    <button class="sec" id="prev">← Oldingi</button>
-    <button id="next">Keyingi →</button>
-  </div>
-  <div class="dots" id="dots"></div>
+<div class="top"><span id="who"></span><span id="cnt"></span><span id="time">⏱ 00:00</span></div>
+<div class="bar"><i id="pb"></i></div><div id="qbox"></div>
+<div class="nav"><button class="sec" id="prev">← Oldingi</button><button id="next">Keyingi →</button></div>
+<div class="dots" id="dots"></div>
 </div>
-
 <div id="res" class="card hide"></div>
+<div class="footer">Al-Xorazmiy vorislari · 1-chorak takrorlash</div>
 </div>
-
 <script>
 "use strict";
-// ===== SAVOLLAR =====
-// OCHIQ = variantli (50 ta). Format: [mavzu, savol, TOGʻRI javob, xato1, xato2, xato3] — variantlar tartibi har safar aralashadi
-const OPEN=[
-[1,"Kompyuterda barcha hisob-kitoblarni bajaradigan asosiy qurilma qaysi?","Protsessor","Monitor","Sichqoncha","Printer"],
-[1,"Kompyuter oʻchirilganda ham fayllar saqlanib qoladigan qurilma qaysi?","Qattiq disk (HDD/SSD)","Operativ xotira (RAM)","Klaviatura","Monitor"],
-[1,"Kompyuterning barcha qismlari oʻrnatiladigan va bir-biriga ulanadigan asosiy plata nima deyiladi?","Ona plata (Motherboard)","Videokarta","Quvvat bloki","Klaviatura"],
-[2,"Operatsion tizimning asosiy vazifasi nima?","Kompyuter qurilmalari va dasturlarini boshqarish","Internet tezligini oshirish","Faqat matn yozish","Rasm chizish"],
-[2,"Quyidagilardan qaysi biri operatsion tizim EMAS?","Photoshop","Windows","Linux","macOS"],
-[2,"Windows ekranining pastki qismidagi, Start tugmasi joylashgan panel nima deyiladi?","Vazifalar paneli (Taskbar)","Fayl boshqargich","Brauzer","Antivirus"],
-[2,"Oʻchirilgan fayllar dastlab qayerga tushadi?","Savat (Recycle Bin)","Yuklab olinganlar","Bu kompyuter","Ish stoli"],
-[3,"1 bayt necha bitga teng?","8","2","10","16"],
-[3,"Windowsda yangi papka yaratish uchun sichqonchaning oʻng tugmasi bosilgach qaysi buyruq tanlanadi?","Yangi (New) → Papka (Folder)","Oʻchirish (Delete)","Xossalar (Properties)","Qayta nomlash (Rename)"],
-[3,"Nusxa olingan faylni boshqa joyga qoʻyish (Paste) uchun tez tugmalar qaysi?","Ctrl + V","Ctrl + C","Ctrl + X","Ctrl + A"],
-[4,"Kompyuterga matn kiritish uchun asosiy qurilma qaysi?","Klaviatura","Monitor","Kolonka","Printer"],
-[4,"Quyidagilardan qaysi biri chiqarish qurilmasi?","Printer","Sichqoncha","Klaviatura","Mikrofon"],
-[4,"Kompyuterda tovushni eshitish uchun qaysi qurilma ishlatiladi?","Kolonka (dinamik)","Mikrofon","Skaner","Veb-kamera"],
-[4,"Flesh-xotira (USB) nima uchun ishlatiladi?","Fayllarni bir kompyuterdan boshqasiga olib oʻtish uchun","Internetga ulanish uchun","Rasm chop etish uchun","Tovush yozish uchun"],
-[5,"Quyidagilardan qaysi biri brauzer?","Google Chrome","Microsoft Word","Telegram","Excel"],
-[5,"Elektron pochta manzili qaysi koʻrinishda toʻgʻri yozilgan?","ali@gmail.com","ali.gmail.com","ali@@gmail","@ali gmail com"],
-[5,"Brauzerda saytga kirish uchun sayt manzili qayerga yoziladi?","Manzil qatoriga (Address bar)","Oynani yopish tugmasiga","Yorliq (tab) nomiga","Pastki vazifalar paneliga"],
-[6,"Antivirus dasturi nima uchun kerak?","Kompyuterni zararli dasturlardan himoya qilish uchun","Internetni tezlashtirish uchun","Rasm chizish uchun","Xotirani kattalashtirish uchun"],
-[6,"Quyidagilardan qaysi biri antivirus dasturi?","Kaspersky","Google Chrome","Microsoft Word","Telegram"],
-[6,"Kompyuterga virus tushishining eng keng tarqalgan yoʻli qaysi?","Notanish fayl va havolalarni ochish","Klaviaturada yozish","Monitorni tozalash","Ekran yorugʻligini oshirish"],
-[7,"Klaviaturada katta harf yozish uchun qaysi tugma bosib turiladi?","Shift","Tab","Esc","Delete"],
-[7,"Oʻn barmoq usulida yozishda boshlangʻich qatordagi chap qoʻl barmoqlari qaysi harflar ustida turadi?","A S D F","Q W E R","Z X C V","1 2 3 4"],
-[7,"Yangi qatorga oʻtish yoki buyruqni tasdiqlash uchun qaysi tugma bosiladi?","Enter","Esc","Shift","Alt"],
-[7,"Kursor oldidagi (chapdagi) harfni oʻchirish uchun qaysi tugma ishlatiladi?","Backspace","Enter","Tab","Esc"],
-[8,"Raqamli savodxonlik nima?","Raqamli texnologiyalardan toʻgʻri va xavfsiz foydalana olish koʻnikmasi","Faqat dasturlash bilish","Kompyuter yasash mahorati","Internetsiz ishlash usuli"],
-[8,"Quyidagilardan qaysi biri raqamli madaniyatga mos?","Internetda boshqalarni hurmat qilib muloqot qilish","Boshqa odamning parolidan foydalanish","Yolgʻon xabarlarni tarqatish","Haqoratli izoh yozish"],
-[8,"Parol va bank karta raqami kabi shaxsiy maʼlumotlarni kimga berish mumkin?","Hech kimga — ular maxfiy saqlanadi","Notanish saytlarga","Ijtimoiy tarmoqdagi tanishmaganlarga","Hamma koʻrishi uchun e’lon qilinadi"],
-[8,"Internetdagi maʼlumotning ishonchliligini tekshirishning eng toʻgʻri usuli qaysi?","Bir nechta ishonchli manbada solishtirib koʻrish","Birinchi chiqqaniga ishonish","Koʻp “like” olganiga ishonish","Doʻst yuborgani uchun ishonish"],
-[9,"Raqamli transformatsiya nima?","Faoliyatni raqamli texnologiyalar asosida oʻzgartirish va soddalashtirish","Eski kompyuterlarni sotish","Qogʻoz hujjatlarni koʻpaytirish","Internetni oʻchirib qoʻyish"],
-[9,"Oʻzbekistonda davlat xizmatlarini onlayn koʻrsatadigan portal qaysi?","my.gov.uz","kun.uz","olx.uz","daryo.uz"],
-[9,"Quyidagilardan qaysi biri raqamli transformatsiyaga misol?","Maktab jurnalining elektron (onlayn) shaklga oʻtishi","Kitobni qoʻlda koʻchirib yozish","Xatni pochta orqali yuborish","Qogʻoz chek yozish"],
-[9,"Telefon orqali naqd pulsiz toʻlov qilish uchun qaysi ilovalar ishlatiladi?","Click va Payme","Word va Excel","Chrome va Opera","Paint va Notepad"],
-[10,"IP-manzil nima?","Tarmoqdagi qurilmaning noyob manzili","Saytning dizayni","Antivirus nomi","Parol turi"],
-[10,"DNS tizimining vazifasi nima?","Domen nomini IP-manzilga aylantirish","Fayllarni arxivlash","Virusni topish","Rasmni tahrirlash"],
-[10,"Sayt manzilidagi HTTPS dagi “S” harfi nimani bildiradi?","Secure — xavfsiz aloqa","Speed — tezlik","Server — server nomi","Site — sayt"],
-[11,"Quyidagilardan qaysi biri bulutli fayl saqlash xizmati?","Google Drive","Paint","Notepad","Calculator"],
-[11,"Google Docs ning asosiy afzalligi nima?","Bir nechta kishi bir hujjat ustida bir vaqtda ishlay oladi","Faqat rasm chizadi","Virusni oʻchiradi","Kompyuterni tezlashtiradi"],
-[11,"Onlayn uchrashuv (video qoʻngʻiroq) oʻtkazish uchun qaysi dastur mos?","Zoom","Paint","Calculator","Notepad"],
-[11,"Bulutli xizmatda saqlangan fayllarga qanday kirish mumkin?","Internet orqali istalgan qurilmadan","Faqat bitta kompyuterdan","Faqat flesh-xotira orqali","Faqat printer orqali"],
-[12,"Git nima?","Kod versiyalarini boshqarish tizimi","Brauzer","Antivirus dasturi","Operatsion tizim"],
-[12,"GitHub nima uchun ishlatiladi?","Kodni onlayn saqlash va hamkorlikda ishlash uchun","Video montaj qilish uchun","Musiqa tinglash uchun","Hujjat chop etish uchun"],
-[12,"Git’da yangi loyihani boshlash (repozitoriy yaratish) buyrugʻi qaysi?","git init","git run","git open","git start"],
-[12,"Git’da loyiha fayllari va oʻzgarishlar tarixi saqlanadigan “ombor” nima deyiladi?","Repozitoriy (repository)","Brauzer","Domen","Hosting"],
-[13,"Android va iOS uchun ilovalar yaratish IT yoʻnalishi qaysi?","Mobile dasturlash","Data Science","Cybersecurity","DevOps"],
-[13,"Katta maʼlumotlarni tahlil qilib xulosa chiqarish yoʻnalishi qaysi?","Data Science","Web dasturlash","Mobile dasturlash","Kompyuter taʼmiri"],
-[13,"Saytning foydalanuvchi koʻradigan tashqi qismi (dizayni) bilan ishlaydigan dasturchi kim?","Frontend dasturchi","Backend dasturchi","Tarmoq muhandisi","Kiberxavfsizlik mutaxassisi"],
-[13,"Axborot va tarmoq xavfsizligini taʼminlovchi IT yoʻnalishi qaysi?","Cybersecurity","Web dasturlash","Mobile dasturlash","Data Science"],
-[14,"Quyidagi parollardan qaysi biri eng xavfsiz?","T7#kP9!mQ2z","12345678","qwerty","Ali2000"],
-[14,"Notanish havolaga kirib, shaxsiy maʼlumotlarni kiritish nimaga olib kelishi mumkin?","Maʼlumotlarning oʻgʻirlanishiga","Internet tezlashishiga","Xotira oshishiga","Ekran yorugʻlashishiga"],
-[14,"Ikki bosqichli tasdiqlash (2FA) nima beradi?","Akkaunt xavfsizligini oshiradi","Internetni tezlashtiradi","Fayllarni arxivlaydi","Reklamani oʻchiradi"]
+const OPEN = [
+[1,"Zamonaviy kompyuter arxitekturasida protsessorning asosiy vazifasi nima?","Buyruqlarni bajarish va hisob-kitob qilish","Fayllarni uzoq muddat saqlash","Tasvirni qogʻozga chiqarish","Tarmoq kabelini ulash"],
+[1,"Kompyuterning asosiy qismlari oʻzaro qaysi qurilma orqali bogʻlanadi?","Ona plata","Quvvat bloki","Monitor","Sovutish ventilyatori"],
+[1,"Kompyuter oʻchirilganda ham maʼlumotni saqlab qoladigan xotira qaysi?","SSD yoki HDD","Operativ xotira","Protsessor keshi","Videoxotiraning bir qismi"],
+[1,"RAM xotiraning asosiy xususiyati qaysi?","Maʼlumotni vaqtincha saqlaydi","Tok uzilganda ham saqlaydi","Faqat tovushni qayta ishlaydi","Internetga ulanishni taʼminlaydi"],
+[1,"Operatsion tizimning vazifasiga qaysi javob mos keladi?","Qurilmalar va dasturlar ishini boshqarish","Faqat internet sahifalarini ochish","Faqat matnli hujjat yaratish","Kompyuter korpusini sovutish"],
+[1,"Windows tizimida fayl nomini oʻzgartirish buyrugʻi qaysi?","Rename","Refresh","Restore","Replace"],
+[1,"Windowsda oynalar orasida almashish uchun qaysi tugmalar ishlatiladi?","Alt + Tab","Ctrl + P","Ctrl + S","Shift + Delete"],
+[2,"Kompyuterga maʼlumot kiritish qurilmasini belgilang.","Klaviatura","Monitor","Printer","Proyektor"],
+[2,"Qaysi qurilma maʼlumotni foydalanuvchiga chiqaradi?","Monitor","Sichqoncha","Mikrofon","Skaner"],
+[2,"Videokonferensiyada foydalanuvchining tasvirini uzatadigan qurilma qaysi?","Veb-kamera","Kolonka","Printer","Plotter"],
+[2,"Kompyuter qismlariga elektr energiyasini taqsimlaydigan qurilma nima?","Quvvat bloki","Ona plata","Videokarta","Qattiq disk"],
+[2,"Quyidagilardan qaysi biri internet brauzeri hisoblanadi?","Mozilla Firefox","Microsoft Excel","Windows Defender","Adobe Photoshop"],
+[2,"Elektron pochta manzilida @ belgisi qanday vazifani bajaradi?","Foydalanuvchi va pochta domenini ajratadi","Xatni avtomatik oʻchiradi","Fayl hajmini kamaytiradi","Parolni yashiradi"],
+[2,"Antivirus dasturining asosiy vazifasi qaysi?","Zararli dasturlarni aniqlash va bloklash","Internet tezligini oshirish","Monitor rangini sozlash","Fayllarni avtomatik tarjima qilish"],
+[3,"Touch typing usulining asosiy maqsadi nima?","Klaviaturaga qaramasdan tez va aniq yozish","Faqat bitta barmoqda yozish","Faqat katta harflardan foydalanish","Sichqonchasiz internetga kirish"],
+[3,"Klaviaturadagi F va J tugmalaridagi kichik boʻrtmalar nima uchun kerak?","Koʻrsatkich barmoqlar joyini sezish uchun","Tugmani tezroq bosish uchun","Harflarni yoritish uchun","Klaviaturani kompyuterga ulash uchun"],
+[3,"Raqamli madaniyatga mos xatti-harakatni toping.","Onlayn muloqotda hurmatni saqlash","Boshqalarning parolini soʻrash","Tekshirilmagan xabarni tarqatish","Ruxsatsiz surat joylash"],
+[3,"Raqamli iz deganda nima tushuniladi?","Internetdagi faoliyatdan qoladigan maʼlumotlar","Kompyuter korpusidagi chang izi","Faylning saqlash manzili","Klaviatura bosish ovozi"],
+[3,"Raqamli transformatsiyaning maqsadi qaysi?","Jarayonlarni raqamli texnologiyalar bilan takomillashtirish","Barcha qogʻozlarni koʻpaytirish","Kompyuterlarni internetdan uzish","Faqat qurilmalar rangini almashtirish"],
+[3,"Kuchli parol uchun qaysi yondashuv maʼqul?","Uzun va turli belgilar aralashmasi","Faqat ism va tugʻilgan yil","Ketma-ket raqamlar","Faqat bitta kichik harf"],
+[3,"Internetdagi axborot ishonchliligini qanday tekshirish toʻgʻri?","Bir nechta ishonchli manbada solishtirish","Faqat sarlavhaga qarash","Koʻp ulashilganiga ishonish","Muallifsiz xabarni darhol qabul qilish"],
+[4,"IP-manzilning vazifasi nima?","Tarmoqdagi qurilmani aniqlash","Sayt dizaynini belgilash","Fayl turini oʻzgartirish","Parolni shifrlash"],
+[4,"Domen nomi nima?","Sayt yoki xizmatning eslab qolish oson manzili","Kompyuterning operativ xotirasi","Internet kabelining turi","Brauzerning maxsus kengaytmasi"],
+[4,"DNS xizmati qanday vazifani bajaradi?","Domen nomini IP-manzilga moslaydi","Fayllarni virusdan tozalaydi","Sayt rasmlarini siqadi","Kompyuterga elektr beradi"],
+[4,"Hosting nima uchun kerak?","Sayt fayllarini serverda joylashtirish uchun","Domen nomini tarjima qilish uchun","Klaviatura tilini almashtirish uchun","Elektron xat yozish uchun"],
+[4,"HTTP va HTTPS orasidagi muhim farq qaysi?","HTTPS aloqa shifrlanishini taʼminlaydi","HTTP faqat telefonda ishlaydi","HTTPS internetsiz ishlaydi","HTTP rasm fayllarini ochmaydi"],
+[4,"Brauzerda URL odatda qayerga kiritiladi?","Manzil qatoriga","Holat satriga","Yuklamalar oynasiga","Vazifalar paneliga"],
+[4,"Server deganda nima tushuniladi?","Boshqa qurilmalarga xizmat yoki resurs taqdim etuvchi tizim","Faqat oʻyin oʻynash qurilmasi","Monitorning ichki platasi","Internetdagi qidiruv soʻzi"],
+[5,"Bulutli xizmatning asosiy xususiyati qaysi?","Maʼlumotlarga internet orqali kirish imkoniyati","Faqat bitta kompyuterda ishlashi","Internetni butunlay almashtirishi","Faqat fleshkada saqlanishi"],
+[5,"Google Drive kabi xizmatlar asosan nima uchun ishlatiladi?","Fayllarni bulutda saqlash va ulashish","Kompyuter virusini yaratish","Operatsion tizim oʻrnatish","Tarmoq kabelini tekshirish"],
+[5,"Google Docsda hamkorlikda ishlash nimani anglatadi?","Bir hujjatni bir necha kishi tahrirlashi","Hujjatni faqat navbat bilan chop etish","Internetni oʻchirib ishlash","Faylni faqat rasmga aylantirish"],
+[5,"Onlayn uchrashuv uchun mos vositani toping.","Zoom","Paint","Notepad","Disk Cleanup"],
+[5,"Bulutdagi faylga boshqa odamni taklif qilishda odatda nima belgilanadi?","Ulashish ruxsati","Monitor oʻlchami","Protsessor tezligi","Fayl kengaytmasi"],
+[5,"Gitning asosiy vazifasi nima?","Fayllardagi oʻzgarishlar tarixini boshqarish","Saytlarni internetda qidirish","Rasmlarni chizish","Kompyuterni virusdan tozalash"],
+[5,"GitHub nima?","Git repozitoriylarini joylash va hamkorlik platformasi","Operatsion tizim turi","Matn muharriri","Antivirus bazasi"],
+[5,"Git repozitoriysi nima?","Loyiha fayllari va versiyalar tarixi saqlanadigan ombor","Internet brauzerining oynasi","Kompyuterning quvvat manbai","Elektron pochta papkasi"],
+[6,"Gitda git status buyrugʻi nimani koʻrsatadi?","Ishchi papkadagi oʻzgarishlar holatini","GitHub parolini","Internet tezligini","Barcha fayllarni oʻchiradi"],
+[6,"Gitda git add buyrugʻi nima qiladi?","Oʻzgarishlarni commitga tayyorlaydi","Loyihani internetga joylaydi","Yangi operatsion tizim oʻrnatadi","Barcha branchlarni oʻchiradi"],
+[6,"Gitda commit nima?","Oʻzgarishlarning qayd etilgan holati","GitHubdagi foydalanuvchi nomi","Saytning domen manzili","Faylni siqish turi"],
+[6,"Branch nima uchun ishlatiladi?","Loyihaning alohida yoʻnalishida ishlash uchun","Internet tezligini oʻlchash uchun","Faylni PDFga aylantirish uchun","Kompyuterni qayta yoqish uchun"],
+[6,"git push buyrugʻi odatda nima qiladi?","Commitlarni masofaviy repozitoriyga yuboradi","Masofaviy fayllarni kompyuterga oladi","Yangi branchni avtomatik oʻchiradi","Loyihani ishga tushiradi"],
+[6,"Veb-saytning foydalanuvchi koʻradigan qismi qaysi yoʻnalishga tegishli?","Frontend","Backend","DevOps","Data Science"],
+[6,"Server tomoni, API va maʼlumotlar bazasi bilan ishlash qaysi yoʻnalish?","Backend","Frontend","UI dizayn","Kompyuter savodxonligi"],
+[6,"Katta maʼlumotlarni tahlil qilishga qaysi IT yoʻnalishi mos?","Data Science","Mobile dizayn","Kompyuter yigʻish","Texnik yozuv"],
+[6,"Android va iOS ilovalarini yaratish qaysi yoʻnalish?","Mobile development","DevOps","Cybersecurity","Data Science"],
+[6,"Dasturiy tizimlarni joylash va infratuzilmani boshqarishga qaysi yoʻnalish yaqin?","DevOps","Frontend","Grafik dizayn","Ofis dasturlari"],
+[7,"Fishing (phishing) hujumi nimaga qaratilgan?","Soxta xabar yoki sayt bilan maxfiy maʼlumotni olish","Kompyuter ekranini tozalash","Internet tezligini oʻlchash","Fayl hajmini kattalashtirish"],
+[7,"Ikki bosqichli tasdiqlash (2FA) nima beradi?","Akkauntga qoʻshimcha himoya qatlamini qoʻshadi","Parolni hammaga koʻrsatadi","Internetni tezlashtiradi","Fayllarni avtomatik siqadi"],
+[7,"Shaxsiy maʼlumotga qaysi biri misol boʻla oladi?","Telefon raqami va tugʻilgan sana","Ochiq ob-havo maʼlumoti","Umumiy matematika formulasi","Ommaviy sayt nomi"],
+[7,"Algoritm nima?","Masalani yechish uchun aniq amallar ketma-ketligi","Kompyuterning tashqi qurilmasi","Internetga ulanish usuli","Faqat rasm chizish dasturi"],
+[7,"Algoritmning aniqlik xususiyati nimani anglatadi?","Har bir buyruq bir maʼnoli tushunarli boʻlishi","Buyruqlar istalgancha oʻzgarishi","Natija doim tasodifiy chiqishi","Faqat internetda bajarilishi"],
+[7,"Blok-sxemada boshlash va tugatish odatda qaysi shakl bilan belgilanadi?","Oval","Romb","Toʻgʻri toʻrtburchak","Parallelogram"],
+[7,"Blok-sxemada shartni tekshirish uchun qaysi shakl ishlatiladi?","Romb","Oval","Doira","Toʻgʻri toʻrtburchak"],
+[8,"Flowgorithm dasturining asosiy vazifasi nima?","Blok-sxema orqali algoritm tuzish va bajarish","Veb-saytlarni hostingga joylash","Rasmni professional tahrirlash","Elektron pochta yuborish"],
+[8,"Algoritmdagi ketma-ket bajariladigan buyruqlar qanday tuzilma?","Chiziqli algoritm","Tarmoqlanuvchi algoritm","Takrorlanuvchi algoritm","Tasodifiy algoritm"],
+[8,"Flowgorithmda foydalanuvchidan qiymat kiritish uchun qaysi amal ishlatiladi?","Input","Output","Declare","Comment"],
+[8,"Natijani ekranga chiqarish uchun qaysi amal ishlatiladi?","Output","Input","Declare","Assign"],
+[8,"Oʻzgaruvchi nima?","Qiymat saqlash uchun nomlangan xotira joyi","Algoritmning tugash belgisi","Faqat matn chiqarish buyrugʻi","Kompyuterning tashqi qurilmasi"],
+[8,"Butun sonlarni saqlash uchun qaysi maʼlumot turi mos?","Integer","String","Boolean","Character"],
+[8,"Matnli qiymatlarni saqlash uchun qaysi tur ishlatiladi?","String","Integer","Real","Boolean"],
+[8,"Mantiqiy qiymat odatda qaysi ikki holatdan birini oladi?","True yoki False","0 dan 100 gacha son","Faqat harflar","Cheksiz matn"],
+[8,"A = 5 va B = 3 boʻlsa, A + B natijasi nechaga teng?","8","2","15","53"],
+[9,"Shartga qarab turli amallarni bajaradigan algoritm qanday ataladi?","Tarmoqlanuvchi algoritm","Chiziqli algoritm","Faqat ketma-ket algoritm","Grafik algoritm"],
+[9,"Flowgorithmda If tuzilmasi nima uchun ishlatiladi?","Shartni tekshirib, yoʻnalishni tanlash","Qiymatni ekranga chiqarish","Oʻzgaruvchi eʼlon qilish","Dasturni saqlash"],
+[9,"Agar x = 7 boʻlsa, x > 5 sharti qanday natija beradi?","True","False","Null","Xatolik"],
+[9,"Tenglikni tekshirish uchun dasturlashda odatda qaysi operator ishlatiladi?","==","=","!=","<"],
+[9,"Agar shart bajarilmasa muqobil amalni bajarish uchun qaysi qism qoʻllanadi?","Else","Input","Output","Declare"],
+[9,"Sikl (loop) nima?","Buyruqlarni bir necha marta takrorlash tuzilmasi","Faqat bitta buyruqni bajarish","Oʻzgaruvchini oʻchirish","Natijani chop etish"],
+[9,"Siklning takrorlanishi odatda nimaga bogʻliq boʻlishi mumkin?","Shart yoki takrorlanish soniga","Monitor rangiga","Fayl nomiga","Klaviatura tiliga"],
+[9,"1 dan 5 gacha sonlarni chiqarish uchun necha marta takrorlash kerak?","5 marta","4 marta","6 marta","10 marta"]
 ];
-// YOPIQ = yozma (20 ta). a: qabul qilinadigan javoblar (3 belgigacha qisqalari faqat butun soʻz sifatida), s: toʻgʻri javob
-const CLOSED=[
-{t:1,q:"Kompyuterning vaqtinchalik (operativ) xotirasi qisqartmasi qanday?",a:["ram","operativ xotira","tezkor xotira"],s:"RAM (operativ xotira)"},
-{t:1,q:"Qattiq diskdan ancha tez ishlaydigan, harakatlanuvchi qismi yoʻq zamonaviy xotira turi qisqartmasi:",a:["ssd","solid state"],s:"SSD"},
-{t:2,q:"Windows operatsion tizimini qaysi kompaniya ishlab chiqargan?",a:["microsoft","maykrosoft","mikrosoft"],s:"Microsoft"},
-{t:3,q:"Axborotning eng kichik oʻlchov birligi nima?",a:["bit"],s:"Bit"},
-{t:3,q:"Belgilangan fayl yoki matndan nusxa olish (Copy) uchun tez tugmalar:",a:["ctrl c","control c"],s:"Ctrl + C"},
-{t:4,q:"Qogʻoz hujjatni kompyuterga rasm/fayl koʻrinishida oʻtkazuvchi qurilma nomi:",a:["skaner","scanner","skanner"],s:"Skaner"},
-{t:5,q:"Elektron pochta manzilida foydalanuvchi nomi va sayt nomini ajratib turuvchi belgi:",a:["@","kuchuk","et belgisi"],s:"@ (“kuchuk” belgisi)"},
-{t:5,q:"Google va Yandex kabi, internetdan axborot topib beradigan tizim qanday ataladi?",a:["qidiruv","search engine","poisk"],s:"Qidiruv tizimi"},
-{t:6,q:"Oʻzini koʻpaytirib, fayllarga zarar yetkazuvchi zararli dastur turi nima?",a:["virus","kompyuter virusi"],s:"Virus"},
-{t:6,q:"Windowsning oʻrnatilgan (ichidagi) antivirusi nomi nima?",a:["defender"],s:"Windows Defender"},
-{t:7,q:"Klaviaturada tugmalarga qaramasdan, barcha barmoqlar bilan yozish usuli qanday ataladi?",a:["barmoq","koʻr","ko'r","touch","blind"],s:"Oʻn barmoq (koʻr) usuli"},
-{t:8,q:"Internetda tarqatiladigan yolgʻon yoki soxta xabarlar odatda qanday ataladi? (inglizcha yoki oʻzbekcha)",a:["fake","feyk","fayk","soxta xabar"],s:"Fake (feyk) xabar"},
-{t:9,q:"Qogʻoz hujjatlar oʻrniga kompyuterda yaratiladigan va saqlanadigan hujjat qanday hujjat deyiladi?",a:["elektron","raqamli"],s:"Elektron hujjat"},
-{t:10,q:"Sayt fayllari saqlanadigan va internetda doim ishlab turadigan serverdagi joy/xizmat nomi:",a:["hosting","xosting"],s:"Hosting"},
-{t:10,q:"Saytning internetdagi nomi (masalan, google.com) nima deb ataladi?",a:["domen","domain"],s:"Domen"},
-{t:11,q:"Internet orqali ishlaydigan “bulutli” xizmatlar inglizcha qanday ataladi? (… xizmatlar)",a:["cloud","klaud"],s:"Cloud"},
-{t:12,q:"Git’da oʻzgarishlarni “suratga olib” saqlab qoʻyish buyrugʻi nima? (git ...)",a:["commit","kommit"],s:"commit"},
-{t:13,q:"AI qisqartmasi oʻzbekcha qanday ochiladi?",a:["sun'iy intellekt","suniy intellekt","sun'iy aql","artificial intelligence"],s:"Sunʼiy intellekt"},
-{t:14,q:"Soxta sayt yoki xabar orqali parol va karta maʼlumotlarini oʻgʻirlash hujumi qanday ataladi?",a:["fishing","phishing","fisshing","fiching"],s:"Fishing (phishing)"},
-{t:14,q:"Maʼlumot yoʻqolib qolmasligi uchun fayllarning qoʻshimcha nusxasini saqlash jarayoni nima deyiladi?",a:["zaxira","backup","bekap","bekup"],s:"Zaxira nusxa (backup)"}
+
+const CLOSED = [
+{t:1,q:"Kompyuterning barcha asosiy qismlari ulanadigan plata nomini yozing.",a:["ona plata","motherboard","mother board"],s:"Ona plata (Motherboard)"},
+{t:1,q:"Kompyuterning vaqtinchalik xotirasi qisqartmasini yozing.",a:["ram"],s:"RAM"},
+{t:1,q:"Fayl nomidan keyin kelib, uning turini bildiradigan qism nima deyiladi?",a:["kengaytma","extension","fayl kengaytmasi"],s:"Fayl kengaytmasi"},
+{t:2,q:"Kompyuterdagi qogʻoz hujjatni raqamli koʻrinishga oʻtkazuvchi qurilma nomi?",a:["skaner","scanner"],s:"Skaner"},
+{t:2,q:"Elektron pochta manzilida ishlatiladigan maxsus belgini yozing.",a:["@"],s:"@ belgisi"},
+{t:2,q:"Windows tizimiga oʻrnatilgan antivirus nomi?",a:["windows defender","defender"],s:"Windows Defender"},
+{t:3,q:"Klaviaturaga qaramasdan yozish usulining inglizcha nomi?",a:["touch typing","touch-typing"],s:"Touch typing"},
+{t:3,q:"Internetdagi foydalanuvchi faoliyatidan qoladigan iz nima deyiladi?",a:["raqamli iz","digital footprint","digital iz"],s:"Raqamli iz"},
+{t:3,q:"Ctrl + C tugmalari qanday amalni bajaradi?",a:["nusxa olish","copy","kopiya"],s:"Nusxa olish (Copy)"},
+{t:4,q:"Saytning internetdagi nomli manzili nima deb ataladi?",a:["domen","domain"],s:"Domen"},
+{t:4,q:"Domen nomini IP-manzilga moslaydigan tizim qisqartmasi?",a:["dns"],s:"DNS"},
+{t:4,q:"Sayt fayllari serverda joylashtiriladigan xizmat nomi?",a:["hosting","xosting"],s:"Hosting"},
+{t:5,q:"Internet orqali saqlash va hisoblash resurslarini taqdim etuvchi model?",a:["bulutli xizmat","cloud","cloud computing","bulutli hisoblash"],s:"Bulutli xizmat (Cloud)"},
+{t:5,q:"GitHubga yuboriladigan loyiha ombori qanday ataladi?",a:["repository","repozitoriy","repo"],s:"Repository (repozitoriy)"},
+{t:5,q:"Git loyihasidagi oʻzgarishlar tarixiga saqlanadigan qayd nima?",a:["commit","kommit"],s:"Commit"},
+{t:6,q:"Gitda yangi branch yaratish uchun ishlatiladigan buyruqdagi asosiy soʻz?",a:["branch"],s:"branch"},
+{t:6,q:"Gitdagi oʻzgarishlarni masofaviy repozitoriyga yuboruvchi buyruq?",a:["git push","push"],s:"git push"},
+{t:6,q:"Veb-saytning server tomoni bilan ishlovchi dasturchi yoʻnalishi?",a:["backend","back end"],s:"Backend"},
+{t:6,q:"Sunʼiy intellektning inglizcha qisqartmasini yozing.",a:["ai"],s:"AI"},
+{t:7,q:"Soxta sayt orqali parolni qoʻlga kiritishga qaratilgan hujum nomi?",a:["phishing","fishing","fishing hujumi"],s:"Phishing"},
+{t:7,q:"Algoritmni grafik shaklda ifodalovchi chizma nima deyiladi?",a:["blok-sxema","blok sxema","flowchart"],s:"Blok-sxema"},
+{t:7,q:"Blok-sxemada shart belgisi sifatida ishlatiladigan geometrik shakl?",a:["romb","diamond"],s:"Romb"},
+{t:8,q:"Flowgorithmda qiymat kiritish bloki nomi?",a:["input"],s:"Input"},
+{t:8,q:"Flowgorithmda natijani chiqarish bloki nomi?",a:["output"],s:"Output"},
+{t:8,q:"Butun son maʼlumot turining inglizcha nomi?",a:["integer","int"],s:"Integer"},
+{t:8,q:"Matnli maʼlumot turining inglizcha nomi?",a:["string"],s:"String"},
+{t:8,q:"Faqat True yoki False qiymat oladigan maʼlumot turi?",a:["boolean","bool"],s:"Boolean"},
+{t:9,q:"Shartga qarab bajarilish yoʻlini tanlaydigan operator nomi?",a:["if"],s:"If"},
+{t:9,q:"If sharti bajarilmaganda muqobil yoʻlni bildiruvchi kalit soʻz?",a:["else"],s:"Else"},
+{t:9,q:"Buyruqlarni qayta-qayta bajaruvchi algoritmik tuzilma nomi?",a:["sikl","loop","takrorlash","takrorlanuvchi algoritm"],s:"Sikl (Loop)"}
 ];
+
 const TOTAL=OPEN.length+CLOSED.length;
-const Q=[...OPEN.map(x=>({t:x[0],q:x[1],o:x.slice(2),c:0,type:"closed",ord:shuffle([0,1,2,3])})),...CLOSED.map(x=>({...x,type:"open"}))];
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-
-// ===== TEKSHIRISH =====
-function norm(s){return String(s).toLowerCase().replace(/[ʻʼ‘’`´]/g,"'").replace(/[^a-z0-9@'\u0400-\u04ff]+/g," ").trim()}
+const Q=[...OPEN.map(x=>({t:x[0],q:x[1],o:x.slice(2),c:0,type:"choice",ord:shuffle([0,1,2,3])})),...CLOSED.map(x=>({...x,type:"written"}))];
+function norm(s){return String(s).toLowerCase().normalize("NFKC").replace(/[ʻʼ‘’`´]/g,"'").replace(/[^a-z0-9@'\u0400-\u04ff]+/g," ").trim()}
 function isRight(q,ans){
-  if(ans==null||ans==="")return false;
-  if(q.type==="closed")return ans===q.c;
-  const n=norm(ans), c=n.replace(/ /g,"");
-  if(!n)return false;
-  const raw=String(ans).toLowerCase();
-  return q.a.some(a=>{
-    if(a==="@")return raw.includes("@")||(" "+n+" ").includes(" kuchuk ");
-    const na=norm(a), ca=na.replace(/ /g,"");
-    if(na.length<=3)return(" "+n+" ").includes(" "+na+" ");
-    return n.includes(na)||c.includes(ca);
-  });
+ if(ans==null||ans==="")return false;
+ if(q.type==="choice")return ans===q.c;
+ const n=norm(ans), compact=n.replace(/ /g,"");if(!n)return false;
+ return q.a.some(a=>{const na=norm(a),ca=na.replace(/ /g,"");if(na==="@")return String(ans).includes("@");if(na.length<=2)return(" "+n+" ").includes(" "+na+" ");return n===na||n.includes(na)||compact.includes(ca)});
 }
-
-// ===== HOLAT =====
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 let cur=0,ans=new Array(TOTAL).fill(null),user="",t0=0,timer=null;
-
-$("go").onclick=start;
-$("name").addEventListener("keydown",e=>{if(e.key==="Enter")start()});
-function start(){
-  user=$("name").value.trim();
-  if(user.length<2){$("name").focus();$("name").style.borderColor="var(--bad)";return}
-  $("start").classList.add("hide");$("quiz").classList.remove("hide");
-  $("who").textContent="👤 "+user;
-  t0=Date.now();timer=setInterval(tick,1000);tick();render();
-}
+$("go").onclick=start;$("name").addEventListener("keydown",e=>{if(e.key==="Enter")start()});
+function start(){user=$("name").value.trim();if(user.length<2){$("name").focus();$("name").style.borderColor="var(--bad)";return}
+ $("start").classList.add("hide");$("quiz").classList.remove("hide");$("who").textContent="👤 "+user;t0=Date.now();timer=setInterval(tick,1000);tick();render()}
 function tick(){const s=Math.floor((Date.now()-t0)/1000);$("time").textContent="⏱ "+String(Math.floor(s/60)).padStart(2,"0")+":"+String(s%60).padStart(2,"0")}
-
-function render(){
-  const q=Q[cur];
-  $("cnt").textContent="Savol "+(cur+1)+" / "+TOTAL;
-  $("pb").style.width=((cur+1)/TOTAL*100)+"%";
-  let h='<span class="tag">'+(q.type==="open"?"Yopiq savol (yozma)":"Ochiq savol (variantli)")+" • Mavzu "+q.t+'</span><h2>'+esc(q.q)+"</h2>";
-  if(q.type==="open"){
-    h+='<input type="text" id="inp" placeholder="Javobingizni yozing..." autocomplete="off" spellcheck="false" value="'+esc(ans[cur]||"")+'">';
-  }else{
-    q.ord.forEach((oi,k)=>{h+='<button class="opt'+(ans[cur]===oi?" sel":"")+'" data-o="'+oi+'">'+"ABCD"[k]+") "+esc(q.o[oi])+"</button>"});
-  }
-  $("qbox").innerHTML=h;
-  if(q.type==="open"){
-    const inp=$("inp");inp.focus();
-    inp.oninput=()=>{ans[cur]=inp.value.trim()||null;dots()};
-    inp.onkeydown=e=>{if(e.key==="Enter")next()};
-  }else{
-    document.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{ans[cur]=+b.dataset.o;render()});
-  }
-  $("prev").disabled=cur===0;
-  $("next").textContent=cur===TOTAL-1?"✔ Yakunlash":"Keyingi →";
-  dots();
-}
-function dots(){
-  $("dots").innerHTML=Q.map((_,i)=>'<b class="'+(ans[i]!=null?"done ":"")+(i===cur?"cur":"")+'" data-i="'+i+'">'+(i+1)+"</b>").join("");
-  document.querySelectorAll("#dots b").forEach(b=>b.onclick=()=>{cur=+b.dataset.i;render()});
-}
-$("prev").onclick=()=>{if(cur>0){cur--;render()}};
-$("next").onclick=next;
-function next(){
-  if(cur<TOTAL-1){cur++;render();return}
-  const left=ans.filter(a=>a==null).length;
-  if(left&&!confirm("Hali "+left+" ta savolga javob bermadingiz. Baribir yakunlaysizmi?"))return;
-  finish();
-}
-
-// ===== NATIJA =====
-function finish(){
-  clearInterval(timer);
-  const secs=Math.floor((Date.now()-t0)/1000);
-  const ok=Q.map((q,i)=>isRight(q,ans[i]));
-  const total=ok.filter(Boolean).length;
-  const openOk=ok.slice(0,OPEN.length).filter(Boolean).length;
-  const closedOk=ok.slice(OPEN.length).filter(Boolean).length;
-  const pct=Math.round(total/TOTAL*100);
-  const grade=pct>=86?"A’lo 🏆":pct>=71?"Yaxshi 👍":pct>=56?"Qoniqarli 🙂":"Mavzularni takrorlash kerak 📚";
-  let h='<div class="score"><p>'+esc(user)+'</p><div class="big">'+total+' / '+TOTAL+'</div><h2 style="margin-top:10px">'+pct+'% — '+grade+'</h2></div>';
-  h+='<div class="stats"><div>Ochiq: <b>'+openOk+' / '+OPEN.length+'</b></div><div>Yopiq: <b>'+closedOk+' / '+CLOSED.length+'</b></div><div>Vaqt: <b>'+Math.floor(secs/60)+' daq '+secs%60+' son</b></div></div>';
-  h+='<div class="nav noprint" style="justify-content:center"><button class="sec" id="tg">Javoblarni koʻrish</button><button class="sec" onclick="window.print()">🖨 Chop etish</button><button onclick="location.reload()">Qaytadan</button></div>';
-  h+='<div id="rv" class="hide" style="margin-top:20px">';
-  Q.forEach((q,i)=>{
-    const right=q.type==="open"?q.s:q.o[q.c];
-    const mine=ans[i]==null?"— javob berilmagan —":(q.type==="open"?ans[i]:q.o[ans[i]]);
-    h+='<div class="rv"><b>'+(i+1)+'.</b> '+esc(q.q)+'<br><span class="'+(ok[i]?"y":"n")+'">'+(ok[i]?"✔ Toʻgʻri":"✘ Xato")+'</span> — sizning javobingiz: <i>'+esc(mine)+'</i>'+(ok[i]?"":'<br>Toʻgʻri javob: <b>'+esc(right)+'</b>')+'</div>';
-  });
-  h+="</div>";
-  $("quiz").classList.add("hide");$("res").classList.remove("hide");$("res").innerHTML=h;
-  $("tg").onclick=()=>$("rv").classList.toggle("hide");
-}
+function render(){const q=Q[cur];$("cnt").textContent="Savol "+(cur+1)+" / "+TOTAL;$("pb").style.width=((cur+1)/TOTAL*100)+"%";
+ let h='<span class="tag">'+(q.type==="written"?"Yozma savol":"Variantli savol")+" • "+q.t+"-hafta</span><h2>"+esc(q.q)+"</h2>";
+ if(q.type==="written")h+='<input type="text" id="inp" placeholder="Javobingizni yozing..." autocomplete="off" spellcheck="false" value="'+esc(ans[cur]||"")+'">';
+ else q.ord.forEach((oi,k)=>{h+='<button class="opt'+(ans[cur]===oi?" sel":"")+'" data-o="'+oi+'">'+"ABCD"[k]+") "+esc(q.o[oi])+"</button>"});
+ $("qbox").innerHTML=h;
+ if(q.type==="written"){const inp=$("inp");inp.focus();inp.oninput=()=>{ans[cur]=inp.value.trim()||null;dots()};inp.onkeydown=e=>{if(e.key==="Enter")next()}}
+ else document.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{ans[cur]=+b.dataset.o;render()});
+ $("prev").disabled=cur===0;$("next").textContent=cur===TOTAL-1?"✔ Yakunlash":"Keyingi →";dots()}
+function dots(){$("dots").innerHTML=Q.map((_,i)=>'<b class="'+(ans[i]!=null?"done ":"")+(i===cur?"cur":"")+'" data-i="'+i+'">'+(i+1)+"</b>").join("");document.querySelectorAll("#dots b").forEach(b=>b.onclick=()=>{cur=+b.dataset.i;render()})}
+$("prev").onclick=()=>{if(cur>0){cur--;render()}};$("next").onclick=next;
+function next(){if(cur<TOTAL-1){cur++;render();return}const left=ans.filter(a=>a==null).length;if(left&&!confirm("Hali "+left+" ta savolga javob bermadingiz. Baribir yakunlaysizmi?"))return;finish()}
+function finish(){clearInterval(timer);const secs=Math.floor((Date.now()-t0)/1000),ok=Q.map((q,i)=>isRight(q,ans[i])),total=ok.filter(Boolean).length,choiceOk=ok.slice(0,OPEN.length).filter(Boolean).length,writtenOk=ok.slice(OPEN.length).filter(Boolean).length,pct=Math.round(total/TOTAL*100);
+ const grade=pct>=86?"A’lo 🏆":pct>=71?"Yaxshi 👍":pct>=56?"Qoniqarli 🙂":"Mavzularni takrorlash kerak 📚";
+ let h='<div class="score"><p>'+esc(user)+'</p><div class="big">'+total+' / '+TOTAL+'</div><h2 style="margin-top:10px">'+pct+'% — '+grade+'</h2></div>';
+ h+='<div class="stats"><div>Variantli: <b>'+choiceOk+' / '+OPEN.length+'</b></div><div>Yozma: <b>'+writtenOk+' / '+CLOSED.length+'</b></div><div>Vaqt: <b>'+Math.floor(secs/60)+' daq '+secs%60+' son</b></div></div>';
+ h+='<div class="nav noprint" style="justify-content:center"><button class="sec" id="tg">Javoblarni koʻrish</button><button class="sec" onclick="window.print()">🖨 Chop etish</button><button onclick="location.reload()">Qaytadan</button></div><div id="rv" class="hide" style="margin-top:20px">';
+ Q.forEach((q,i)=>{const right=q.type==="written"?q.s:q.o[q.c],mine=ans[i]==null?"— javob berilmagan —":(q.type==="written"?ans[i]:q.o[ans[i]]);
+ h+='<div class="rv"><b>'+(i+1)+'.</b> '+esc(q.q)+'<br><span class="'+(ok[i]?"y":"n")+'">'+(ok[i]?"✔ Toʻgʻri":"✘ Xato")+'</span> — sizning javobingiz: <i>'+esc(mine)+'</i>'+(ok[i]?"":'<br>Toʻgʻri javob: <b>'+esc(right)+'</b>')+'</div>'});
+ h+="</div>";$("quiz").classList.add("hide");$("res").classList.remove("hide");$("res").innerHTML=h;$("tg").onclick=()=>$("rv").classList.toggle("hide")}
 </script>
 </body>
 </html>
